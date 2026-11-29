@@ -18,6 +18,7 @@
         <maxGenerationAge>50</maxGenerationAge>
         <apparelTags>
             <li>FCP_Railroad_Agent</li>
+            <li>IndustrialBasic</li>
         </apparelTags>
         <apparelMoney>500~800</apparelMoney>
         <weaponMoney>400~700</weaponMoney>
