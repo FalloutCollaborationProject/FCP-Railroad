@@ -14,7 +14,7 @@
             <li>(0.5, 0.47, 0.42)</li>
         </colorSpectrum>
         <maxConfigurableAtWorldCreation>3</maxConfigurableAtWorldCreation>
-        <factionNameMaker>NamerFactionOutlander</factionNameMaker>
+        <fixedName>The Railroad</fixedName>
         <settlementNameMaker>NamerSettlementOutlander</settlementNameMaker>
         <pawnSingular>agent</pawnSingular>
         <pawnsPlural>Railroad</pawnsPlural>

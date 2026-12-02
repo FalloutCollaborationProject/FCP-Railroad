@@ -9,7 +9,7 @@
         <stages>
             <li>
                 <label>Institute loyalist</label>
-                <description>{0} still thinks a mind that can think and fear and choose is just property with a warranty. I can't unhear that.</description>
+                <description>They still think a mind that can think and fear and choose is just property with a warranty. I can't unhear that.</description>
                 <baseOpinionOffset>-10</baseOpinionOffset>
             </li>
         </stages>
@@ -23,7 +23,7 @@
         <stages>
             <li>
                 <label>Brotherhood zealot</label>
-                <description>{0} would put a bullet in a synth just for existing. Doesn't matter to them what's inside, only what it's made of.</description>
+                <description>They would put a bullet in a synth just for existing. Doesn't matter to them what's inside, only what it's made of.</description>
                 <baseOpinionOffset>-10</baseOpinionOffset>
             </li>
         </stages>
